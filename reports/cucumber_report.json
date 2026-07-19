@@ -1,0 +1,118 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-functionality;login-with-invalid-credentials",
+        "keyword": "Scenario",
+        "line": 14,
+        "name": "Login with invalid credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 68114399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "User launches the application",
+            "match": {
+              "location": "src\\step-definations\\Login.ts:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3034851300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 15,
+            "name": "User clicks on Login link",
+            "match": {
+              "location": "src\\step-definations\\Login.ts:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 406796900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 16,
+            "name": "User enters email \"invalid@gmail.com\"",
+            "match": {
+              "location": "src\\step-definations\\Login.ts:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 33536900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "User enters password \"wrongpassword\"",
+            "match": {
+              "location": "src\\step-definations\\Login.ts:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9741100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 18,
+            "name": "User clicks on Login button",
+            "match": {
+              "location": "src\\step-definations\\Login.ts:25"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 361594500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "User should see login error message",
+            "match": {
+              "location": "src\\step-definations\\Login.ts:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 30833200
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 5986200
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "login-functionality",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "Login Functionality",
+    "tags": [],
+    "uri": "Features\\login.feature"
+  }
+]

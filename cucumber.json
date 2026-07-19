@@ -1,0 +1,19 @@
+{
+    "default": {
+        "path": [
+            "Features/**/*.feature"
+        ],
+        "require": [
+            "src/step-definations/**/*.ts",
+            "src/Hooks/**/*.ts"
+        ],
+        "requireModule": [
+            "ts-node/register"
+        ],
+        "format": [
+            "progress",
+            "json:reports/cucumber_report.json",
+            "html:reports/cucumber_report.html"
+        ]
+    }
+} 
