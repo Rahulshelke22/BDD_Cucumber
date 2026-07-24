@@ -4,95 +4,56 @@
     "elements": [
       {
         "description": "",
-        "id": "login-functionality;login-with-invalid-credentials",
+        "id": "search-functionality;user-is-able-to-search",
         "keyword": "Scenario",
-        "line": 14,
-        "name": "Login with invalid credentials",
+        "line": 6,
+        "name": "User is able to search",
         "steps": [
           {
             "keyword": "Before",
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 68114399
+              "duration": 520612499
             }
           },
           {
             "arguments": [],
             "keyword": "Given ",
-            "line": 5,
-            "name": "User launches the application",
+            "line": 4,
+            "name": "User launches the page",
             "match": {
-              "location": "src\\step-definations\\Login.ts:8"
+              "location": "src\\step-definations\\search.ts:11"
             },
             "result": {
               "status": "passed",
-              "duration": 3034851300
+              "duration": 7410818600
             }
           },
           {
             "arguments": [],
             "keyword": "When ",
-            "line": 15,
-            "name": "User clicks on Login link",
+            "line": 7,
+            "name": "User put the search item in search box",
             "match": {
-              "location": "src\\step-definations\\Login.ts:13"
+              "location": "src\\step-definations\\search.ts:18"
             },
             "result": {
               "status": "passed",
-              "duration": 406796900
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 16,
-            "name": "User enters email \"invalid@gmail.com\"",
-            "match": {
-              "location": "src\\step-definations\\Login.ts:17"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 33536900
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 17,
-            "name": "User enters password \"wrongpassword\"",
-            "match": {
-              "location": "src\\step-definations\\Login.ts:21"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 9741100
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 18,
-            "name": "User clicks on Login button",
-            "match": {
-              "location": "src\\step-definations\\Login.ts:25"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 361594500
+              "duration": 84058100
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
-            "line": 19,
-            "name": "User should see login error message",
+            "line": 8,
+            "name": "User user click on search button",
             "match": {
-              "location": "src\\step-definations\\Login.ts:33"
+              "location": "src\\step-definations\\search.ts:22"
             },
             "result": {
               "status": "passed",
-              "duration": 30833200
+              "duration": 837446900
             }
           },
           {
@@ -100,7 +61,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 5986200
+              "duration": 358065800
             }
           }
         ],
@@ -108,11 +69,11 @@
         "type": "scenario"
       }
     ],
-    "id": "login-functionality",
-    "line": 2,
+    "id": "search-functionality",
+    "line": 1,
     "keyword": "Feature",
-    "name": "Login Functionality",
+    "name": "search Functionality",
     "tags": [],
-    "uri": "Features\\login.feature"
+    "uri": "Features\\search.feature"
   }
 ]

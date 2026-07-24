@@ -1,7 +1,3 @@
-export const config={
-
-    baseUrl:'demowebshop.tricentis.com/',
-    
-
-
-}
+export const config = {
+    baseUrl: "https://demowebshop.tricentis.com"
+};

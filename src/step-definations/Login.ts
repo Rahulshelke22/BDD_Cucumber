@@ -4,11 +4,12 @@ import { page } from '../Hooks/hooks';
 import { config } from '../Utils/config';
 
 //let loginPage :LoginPage
-let loginPage = new LoginPage(page);
+let loginPage:LoginPage;
 
 
 Given('User launches the application', async function () {
-     //loginPage = new LoginPage(page);
+     loginPage = new LoginPage(page);
+     
     await loginPage.navigate(config.baseUrl);
 });
 

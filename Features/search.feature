@@ -1,7 +1,7 @@
 Feature: search Functionality
 
   Background:
-    Given User launches the seachpage
+    Given User launches the page
 
   Scenario: User is able to search 
     When User put the search item in search box
