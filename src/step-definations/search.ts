@@ -22,3 +22,11 @@ When('User put the search item in search box', async function () {
 Then('User user click on search button', async function () {
     await search.clickOnSerachButton()
 });
+
+Then('User click on 1st product', async function () {
+    await search.selectTheProduct()
+});
+
+Then('User click on addtocart button', async function () {
+    await search.clickOnAddto()
+});

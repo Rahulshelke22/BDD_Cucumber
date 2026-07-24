@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
 
-    "test": "cucumber-js Features/login.feature "
+    "test": "cucumber-js Features/login.feature ",
+    "test:search": "cucumber-js Features/search.feature"
    
   },
   "keywords": [],

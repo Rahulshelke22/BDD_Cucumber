@@ -14,7 +14,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 520612499
+              "duration": 444133300
             }
           },
           {
@@ -27,7 +27,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 7410818600
+              "duration": 6511871000
             }
           },
           {
@@ -40,7 +40,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 84058100
+              "duration": 54031300
             }
           },
           {
@@ -53,7 +53,33 @@
             },
             "result": {
               "status": "passed",
-              "duration": 837446900
+              "duration": 723530600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "User click on 1st product",
+            "match": {
+              "location": "src\\step-definations\\search.ts:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 659526200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "User click on addtocart button",
+            "match": {
+              "location": "src\\step-definations\\search.ts:30"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 223237999
             }
           },
           {
@@ -61,7 +87,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 358065800
+              "duration": 274986499
             }
           }
         ],
