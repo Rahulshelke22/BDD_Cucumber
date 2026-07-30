@@ -4,82 +4,95 @@
     "elements": [
       {
         "description": "",
-        "id": "search-functionality;user-is-able-to-search",
+        "id": "login-functionality;login-with-valid-credentials",
         "keyword": "Scenario",
-        "line": 6,
-        "name": "User is able to search",
+        "line": 7,
+        "name": "Login with valid credentials",
         "steps": [
           {
             "keyword": "Before",
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 444133300
+              "duration": 763366399
             }
           },
           {
             "arguments": [],
             "keyword": "Given ",
-            "line": 4,
-            "name": "User launches the page",
+            "line": 5,
+            "name": "User launches the application",
             "match": {
-              "location": "src\\step-definations\\search.ts:11"
+              "location": "src\\step-definations\\Login.ts:10"
             },
             "result": {
               "status": "passed",
-              "duration": 6511871000
+              "duration": 5754056300
             }
           },
           {
             "arguments": [],
             "keyword": "When ",
-            "line": 7,
-            "name": "User put the search item in search box",
-            "match": {
-              "location": "src\\step-definations\\search.ts:18"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 54031300
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
             "line": 8,
-            "name": "User user click on search button",
+            "name": "User clicks on Login link",
             "match": {
-              "location": "src\\step-definations\\search.ts:22"
+              "location": "src\\step-definations\\Login.ts:16"
             },
             "result": {
               "status": "passed",
-              "duration": 723530600
+              "duration": 435103399
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
             "line": 9,
-            "name": "User click on 1st product",
+            "name": "User enters email \"shelkerahul@gamil.com\"",
             "match": {
-              "location": "src\\step-definations\\search.ts:26"
+              "location": "src\\step-definations\\Login.ts:20"
             },
             "result": {
               "status": "passed",
-              "duration": 659526200
+              "duration": 36165000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "User enters password \"Snehal@1498\"",
+            "match": {
+              "location": "src\\step-definations\\Login.ts:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 15601300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "User clicks on Login button",
+            "match": {
+              "location": "src\\step-definations\\Login.ts:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 816185199
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
-            "line": 10,
-            "name": "User click on addtocart button",
+            "line": 12,
+            "name": "User should be logged in successfully",
             "match": {
-              "location": "src\\step-definations\\search.ts:30"
+              "location": "src\\step-definations\\Login.ts:32"
             },
             "result": {
               "status": "passed",
-              "duration": 223237999
+              "duration": 35719399
             }
           },
           {
@@ -87,7 +100,112 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 274986499
+              "duration": 229170500
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;login-with-invalid-credentials",
+        "keyword": "Scenario",
+        "line": 14,
+        "name": "Login with invalid credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 329924500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "User launches the application",
+            "match": {
+              "location": "src\\step-definations\\Login.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7222439099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 15,
+            "name": "User clicks on Login link",
+            "match": {
+              "location": "src\\step-definations\\Login.ts:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 448431800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 16,
+            "name": "User enters email \"invalid@gmail.com\"",
+            "match": {
+              "location": "src\\step-definations\\Login.ts:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 38213499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "User enters password \"wrongpassword\"",
+            "match": {
+              "location": "src\\step-definations\\Login.ts:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 15543099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 18,
+            "name": "User clicks on Login button",
+            "match": {
+              "location": "src\\step-definations\\Login.ts:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 423946599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "User should see login error message",
+            "match": {
+              "location": "src\\step-definations\\Login.ts:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 35482700
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 213224500
             }
           }
         ],
@@ -95,11 +213,11 @@
         "type": "scenario"
       }
     ],
-    "id": "search-functionality",
-    "line": 1,
+    "id": "login-functionality",
+    "line": 2,
     "keyword": "Feature",
-    "name": "search Functionality",
+    "name": "Login Functionality",
     "tags": [],
-    "uri": "Features\\search.feature"
+    "uri": "Features\\login.feature"
   }
 ]

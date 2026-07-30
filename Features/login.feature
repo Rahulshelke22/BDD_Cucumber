@@ -11,12 +11,14 @@ Feature: Login Functionality
     And User clicks on Login button
     Then User should be logged in successfully
 
-  # Scenario: Login with invalid credentials
-  #   When User clicks on Login link
-  #   And User enters email "invalid@gmail.com"
-  #   And User enters password "wrongpassword"
-  #   And User clicks on Login button
-  #   Then User should see login error message
+
+@invalid
+  Scenario: Login with invalid credentials
+    When User clicks on Login link
+    And User enters email "invalid@gmail.com"
+    And User enters password "wrongpassword"
+    And User clicks on Login button
+    Then User should see login error message
 
         # Examples:
         #     | usename                |  password | 
